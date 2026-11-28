@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 50" width="1000" height="50">
+<defs><filter id="g" x="-10%" y="-100%" width="120%" height="300%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<path d="M0 25 H280 L295 25 L305 6 L320 44 L332 25 H560 L575 25 L585 10 L600 40 L610 25 H1000" fill="none" stroke="#0e3a4a" stroke-width="2"/>
+<path d="M0 25 H280 L295 25 L305 6 L320 44 L332 25 H560 L575 25 L585 10 L600 40 L610 25 H1000" fill="none" stroke="#22d3ee" stroke-width="3" stroke-linecap="round" pathLength="1000" stroke-dasharray="130 870" filter="url(#g)"><animate attributeName="stroke-dashoffset" from="130" to="-1000" dur="3.2s" repeatCount="indefinite"/></path>
+<circle r="4" fill="#fff" filter="url(#g)"><animateMotion path="M0 25 H280 L295 25 L305 6 L320 44 L332 25 H560 L575 25 L585 10 L600 40 L610 25 H1000" dur="3.2s" repeatCount="indefinite"/></circle></svg>

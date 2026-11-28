@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 388" width="900" height="388" font-family="'Fira Code','JetBrains Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace">
+<rect width="900" height="388" rx="14" fill="#0d1117" stroke="#1f2937" stroke-width="2"/><path d="M0 14A14 14 0 0 1 14 0H886A14 14 0 0 1 900 14V40H0Z" fill="#161b22"/>
+<circle cx="28" cy="20" r="6" fill="#ef4444"/><circle cx="50" cy="20" r="6" fill="#fbbf24"/><circle cx="72" cy="20" r="6" fill="#34d399"/>
+<text x="450" y="25" text-anchor="middle" font-size="13" fill="#64748b">zahi@shop-pc: ~/offline</text><defs>
+<clipPath id="c0"><rect x="0" y="58" width="0" height="30"><animate attributeName="width" values="0;0;900;900;0" keyTimes="0;0.0375;0.1000;0.97;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="c1"><rect x="0" y="90" width="0" height="30"><animate attributeName="width" values="0;0;900;900;0" keyTimes="0;0.1281;0.1906;0.97;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="c2"><rect x="0" y="122" width="0" height="30"><animate attributeName="width" values="0;0;900;900;0" keyTimes="0;0.2188;0.2812;0.97;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="c3"><rect x="0" y="154" width="0" height="30"><animate attributeName="width" values="0;0;900;900;0" keyTimes="0;0.3094;0.3719;0.97;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="c4"><rect x="0" y="186" width="0" height="30"><animate attributeName="width" values="0;0;900;900;0" keyTimes="0;0.4000;0.4625;0.97;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="c5"><rect x="0" y="218" width="0" height="30"><animate attributeName="width" values="0;0;900;900;0" keyTimes="0;0.4906;0.5531;0.97;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="c6"><rect x="0" y="250" width="0" height="30"><animate attributeName="width" values="0;0;900;900;0" keyTimes="0;0.5812;0.6437;0.97;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="c7"><rect x="0" y="282" width="0" height="30"><animate attributeName="width" values="0;0;900;900;0" keyTimes="0;0.6719;0.7344;0.97;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="c8"><rect x="0" y="314" width="0" height="30"><animate attributeName="width" values="0;0;900;900;0" keyTimes="0;0.7625;0.8250;0.97;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+<text x="30" y="82" font-size="16" xml:space="preserve" clip-path="url(#c0)"><tspan fill="#34d399">$ </tspan><tspan fill="#fff">zahi start </tspan><tspan fill="#22d3ee">--offline</tspan></text>
+<text x="30" y="114" font-size="16" xml:space="preserve" clip-path="url(#c1)"><tspan fill="#34d399">[ OK ] </tspan><tspan fill="#cbd5e1">local server online ......... 192.168.1.10:8000</tspan></text>
+<text x="30" y="146" font-size="16" xml:space="preserve" clip-path="url(#c2)"><tspan fill="#34d399">[ OK ] </tspan><tspan fill="#cbd5e1">postgres 18 ................. ready</tspan></text>
+<text x="30" y="178" font-size="16" xml:space="preserve" clip-path="url(#c3)"><tspan fill="#34d399">[ OK ] </tspan><tspan fill="#cbd5e1">android + windows clients ... synced</tspan></text>
+<text x="30" y="210" font-size="16" xml:space="preserve" clip-path="url(#c4)"><tspan fill="#34d399">$ </tspan><tspan fill="#fff">zahi print </tspan><tspan fill="#22d3ee">--receipt 1042</tspan></text>
+<text x="30" y="242" font-size="16" xml:space="preserve" clip-path="url(#c5)"><tspan fill="#34d399">[ OK ] </tspan><tspan fill="#cbd5e1">ZahiPrint -&gt; counter printer .. done</tspan></text>
+<text x="30" y="274" font-size="16" xml:space="preserve" clip-path="url(#c6)"><tspan fill="#34d399">$ </tspan><tspan fill="#fff">ping </tspan><tspan fill="#22d3ee">8.8.8.8</tspan></text>
+<text x="30" y="306" font-size="16" xml:space="preserve" clip-path="url(#c7)"><tspan fill="#ef4444">[FAIL] </tspan><tspan fill="#cbd5e1">request timed out</tspan></text>
+<text x="30" y="338" font-size="16" xml:space="preserve" clip-path="url(#c8)"><tspan fill="#fbbf24">&gt; </tspan><tspan fill="#fbbf24">...and nobody noticed. The shop is still open.</tspan></text>
+<rect x="30" y="348" width="10" height="20" fill="#22d3ee"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect></svg>
